@@ -1,0 +1,23 @@
+# Node.js dependencies
+node_modules/
+
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated hardware files
+build/
+dist/
+
+# Logs
+*.log
+
+# macOS files
+.DS_Store
